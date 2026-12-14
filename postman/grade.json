@@ -31,15 +31,10 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://127.0.0.1:3000/health",
-					"protocol": "http",
+					"raw": "{{baseUrl}}/health",
 					"host": [
-						"127",
-						"0",
-						"0",
-						"1"
+						"{{baseUrl}}"
 					],
-					"port": "3000",
 					"path": [
 						"health"
 					]
@@ -84,15 +79,10 @@
 					}
 				},
 				"url": {
-					"raw": "http://127.0.0.1:3000/api/grade",
-					"protocol": "http",
+					"raw": "{{baseUrl}}/api/grade",
 					"host": [
-						"127",
-						"0",
-						"0",
-						"1"
+						"{{baseUrl}}"
 					],
-					"port": "3000",
 					"path": [
 						"api",
 						"grade"
@@ -138,15 +128,10 @@
 					}
 				},
 				"url": {
-					"raw": "http://127.0.0.1:3000/api/grade",
-					"protocol": "http",
+					"raw": "{{baseUrl}}/api/grade",
 					"host": [
-						"127",
-						"0",
-						"0",
-						"1"
+						"{{baseUrl}}"
 					],
-					"port": "3000",
 					"path": [
 						"api",
 						"grade"
@@ -192,15 +177,10 @@
 					}
 				},
 				"url": {
-					"raw": "http://127.0.0.1:3000/api/grade",
-					"protocol": "http",
+					"raw": "{{baseUrl}}/api/grade",
 					"host": [
-						"127",
-						"0",
-						"0",
-						"1"
+						"{{baseUrl}}"
 					],
-					"port": "3000",
 					"path": [
 						"api",
 						"grade"
@@ -243,15 +223,10 @@
 					}
 				},
 				"url": {
-					"raw": "http://127.0.0.1:3000/api/grade",
-					"protocol": "http",
+					"raw": "{{baseUrl}}/api/grade",
 					"host": [
-						"127",
-						"0",
-						"0",
-						"1"
+						"{{baseUrl}}"
 					],
-					"port": "3000",
 					"path": [
 						"api",
 						"grade"
