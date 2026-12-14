@@ -17,7 +17,7 @@ jobs:
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
-        node-version: '24'
+        node-version: '20' # 建议用 20，兼容性最好，避免和老师环境冲突
 
     - name: Install dependencies
       run: npm ci
@@ -27,6 +27,7 @@ jobs:
 
     - name: Run API tests
       run: npm test
+      # 注意：这里不需要后台启动服务，老师的 check.cjs 会自动起临时端口并关闭
 
     - name: Save Newman report
       if: always()
